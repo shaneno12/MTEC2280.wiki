@@ -38,5 +38,7 @@ Last day of class, finish codes, had to do work on 2 finals classes, so i couldn
 # FINALS WEEK 
 Working on Arduino to python, difficult work happening right now, trying to make it work.... hope we can.
 
+# Date: May 25th 2016 - 2:00 pm 
+We got the code and the sound to work, Adrunio and python are connected.... hope it goes well.. 
 
 (<a href="http://s569.photobucket.com/user/shaneno1626/media/image1_zpsyseszvzo.jpg.html" target="_blank"><img src="http://i569.photobucket.com/albums/ss134/shaneno1626/image1_zpsyseszvzo.jpg" border="0" alt=" photo image1_zpsyseszvzo.jpg"/></a>)
